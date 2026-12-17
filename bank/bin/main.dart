@@ -99,7 +99,7 @@ int openAccount(List<BankAccount> accounts, int nextAccountNumber) {
     ownerName: ownerName,
     email: email,
     accountType: accountType,
-    balance: 0.0,
+    balance: 0.00,
   );
   accounts.add(account);
   print('${AppConstants.accountCreatedMessage} Number: ${account.accountNumber}');
