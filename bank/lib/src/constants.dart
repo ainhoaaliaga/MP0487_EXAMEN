@@ -28,5 +28,5 @@ class AppConstants {
   static const String withdrawalSuccessMessage = 'Withdrawal completed.';
   static const String accountClosedSuccessMessage = 'Account closed.';
   static const String accountAlreadyExistsMessage =
-      'An account with that number already exists.';
+      'An account with that number already exiss.';
 }
